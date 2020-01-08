@@ -3,6 +3,7 @@
 Welcome to the DesignPatterns wiki!
 
 Project lang: Java
+
 Java IDE: IJ
 
 This project run all OOP concepts (interfaces, abstraction, encapsulation,inheritance, polymorphism) 
